@@ -303,11 +303,11 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].arrival_time` | string |  |
 | `results[].departure_time` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Expedia Search API
 
@@ -459,7 +459,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].rating_score` | number |  |
 | `results[].current_price` | integer |  |
 | `results[].reviews_count` | integer |  |
-| `results[].discount_badge` | object |  |
+| `results[].discount_badge` | null |  |
 | `results[].special_offers` | string[] |  |
 | `results[].taxes_included` | boolean |  |
 | `results[].rating_category` | string |  |
