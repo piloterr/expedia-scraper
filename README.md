@@ -16,9 +16,9 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Expedia Ad API](#expedia-ad-api) | `/v2/expedia/ad` | 2 | Fetch one Expedia hotel from its information URL |
-| [Expedia Flight API](#expedia-flight-api) | `/v2/expedia/flight` | 2 | Search Expedia flights by airport route and dates, or by a flight search URL. Each offer includes the airline, times, stops, and displayed price. |
-| [Expedia Search API](#expedia-search-api) | `/v2/expedia/search` | 2 | Execute a hotel search on Expedia using a direct search URL and receive structured hotel listings with prices, ratings, and availability. |
+| [Expedia Ad API](#expedia-ad-api) | `/v2/expedia/ad` | 200 | Fetch one Expedia hotel from its information URL |
+| [Expedia Flight API](#expedia-flight-api) | `/v2/expedia/flight` | 200 | Search Expedia flights by airport route and dates, or by a flight search URL. Each offer includes the airline, times, stops, and displayed price. |
+| [Expedia Search API](#expedia-search-api) | `/v2/expedia/search` | 200 | Execute a hotel search on Expedia using a direct search URL and receive structured hotel listings with prices, ratings, and availability. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Fetch one Expedia hotel from its information URL: name, postal address, and amenity groups.
 
-`GET | POST https://api.piloterr.com/v2/expedia/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/expedia/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -175,7 +175,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Expedia flights by airport route and dates, or by a flight search URL. Each offer includes the airline, times, stops, and displayed price.
 
-`GET | POST https://api.piloterr.com/v2/expedia/flight` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/expedia/flight` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -313,7 +313,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Execute a hotel search on Expedia using a direct search URL and receive structured hotel listings with prices, ratings, and availability.
 
-`GET | POST https://api.piloterr.com/v2/expedia/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/expedia/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -507,7 +507,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/expedia/ad` **2**, `/v2/expedia/flight` **2**, `/v2/expedia/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/expedia/ad` **200**, `/v2/expedia/flight` **200**, `/v2/expedia/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Expedia API return?
 
